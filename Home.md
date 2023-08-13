@@ -1,1 +1,3 @@
-Welcome to the Minecraft-Abyss-Wiki wiki!
+这里是 深渊 服务器的Wiki页面
+
+你可以在这里找到有关服务器的说明

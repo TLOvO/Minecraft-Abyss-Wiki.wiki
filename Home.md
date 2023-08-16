@@ -1,4 +1,4 @@
-<P align="center">这里是 深渊 服务器的Wiki页面</p>
+<P align="center"><font size='20'>这里是 深渊 服务器的Wiki页面</font></p>
 
 <P align="center">你可以在这里找到有关服务器的说明</p>
 

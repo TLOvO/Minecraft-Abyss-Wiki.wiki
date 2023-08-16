@@ -4,4 +4,4 @@
 
 有关服务器的 问题或意见请投至 Issue
 
-(![](http://qungz.photo.store.qq.com/qun-qungz/V529mr4x14UkYx27W2cW0BxPSa1qtJ0d/V5bCQAzMTk4ODI4Njioo9xkg3liGQ!!/800?w5=1846&h5=1080&rf=viewer_421))
+![](http://qungz.photo.store.qq.com/qun-qungz/V529mr4x14UkYx27W2cW0BxPSa1qtJ0d/V5bCQAzMTk4ODI4Njioo9xkg3liGQ!!/800?w5=1846&h5=1080&rf=viewer_421)
